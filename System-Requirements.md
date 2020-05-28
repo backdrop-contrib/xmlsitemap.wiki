@@ -10,3 +10,7 @@ The XML sitemap module's requirements are no different than a standard PHP insta
 
  1. PHP [XML extension](http://www.php.net/manual/en/ref.xml.php). This extension is enabled by default in a standard PHP installation, except for some CentOS systems. This extension is required to run Backdrop.
  2. PHP [XML Writer extension](http://www.php.net/manual/en/intro.xmlwriter.php). This extension is enabled by default in a standard PHP installation, except on some Gentoo systems.
+
+
+
+*[Original source](https://www.drupal.org/documentation/modules/xmlsitemap/requirements)*
